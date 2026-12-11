@@ -49,4 +49,13 @@ document.getElementById('interestForm').addEventListener('submit',e=>{
  window.open('https://wa.me/254757899673?text='+encodeURIComponent(msg),'_blank','noopener');
 });
 </script>
+ <script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("/service-worker.js")
+      .then(() => console.log("AJIRA app ready"))
+      .catch(error => console.error(error));
+  });
+}
+ </script>
 </body></html>
